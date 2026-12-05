@@ -1,0 +1,285 @@
+(footprint "Jack_Pin_RCA_MJ-526_AVVICON"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "RCA Jack, horizontal, through-hole, without switch")
+	(tags "RCA jack horizontal")
+	(property "Reference" "REF**"
+		(at -5.588 -7.112 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d6131c6c-48ac-47e0-b4cd-2987ed1d0aa7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Jack_Pin_RCA_MJ-526_AVVICON"
+		(at -10.99 10.414 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "63e16e6b-5742-46c3-af4d-b1651a03589e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -15.24 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f35e8eb8-d305-45a6-a486-080098d4cc2c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -15.24 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eaff3b66-36ef-4e25-8ffd-71d2ff0dfec2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.588 -5.842)
+		(end -5.588 -3.048)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dba9a90b-4678-4bb6-bf69-0a810e42aaf5")
+	)
+	(fp_line
+		(start -5.588 -4.064)
+		(end -7.62 -4.064)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b536e02c-20ab-47b8-b6ba-92f42a0fb272")
+	)
+	(fp_line
+		(start -5.588 4.064)
+		(end -7.62 4.064)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5f03d490-1d1d-4f24-857d-4dd9a7db8242")
+	)
+	(fp_line
+		(start -5.588 5.842)
+		(end -5.588 3.048)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ee316da3-c27d-438d-9acf-7e02c91cca07")
+	)
+	(fp_line
+		(start -3.048 -5.842)
+		(end -5.588 -5.842)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ad89747c-f974-4652-9cc3-84db7d21eaf8")
+	)
+	(fp_line
+		(start -3.048 5.842)
+		(end -5.588 5.842)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0d25a2c1-6a14-4037-b2d1-59864921015e")
+	)
+	(fp_line
+		(start 1.524 3.048)
+		(end 1.524 1.778)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7cfe5b2d-ffa7-4db9-919c-e9f0c05f32a0")
+	)
+	(fp_line
+		(start -15.24 -6.25)
+		(end -15.24 6.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "41f7f0ab-e687-4dd7-94c1-2409091f5850")
+	)
+	(fp_rect
+		(start -21.04 -7.874)
+		(end 2.286 7.874)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "7dcf82f0-5d3c-4f1a-80c2-c8a681981d05")
+	)
+	(fp_line
+		(start -15.24 -4.25)
+		(end -15.24 4.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3400f4ed-2280-4015-b38c-2ace0d81c3f8")
+	)
+	(fp_line
+		(start -5.334 -5.588)
+		(end -5.334 -4.318)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6b8348ce-17aa-4b88-ad3b-e120aed95b1d")
+	)
+	(fp_line
+		(start -5.334 -4.25)
+		(end -15.24 -4.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1c4cbfe1-c9ef-4be8-b75f-114a4766d3aa")
+	)
+	(fp_line
+		(start -5.334 4.25)
+		(end -15.24 4.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a1a376da-edd5-4c74-ade6-037d9345d42d")
+	)
+	(fp_line
+		(start -5.334 4.318)
+		(end -5.334 5.588)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1a9e9129-5ffc-41ca-b1fc-ff67c873e593")
+	)
+	(fp_line
+		(start 1.27 -5.588)
+		(end -5.334 -5.588)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "aeb93186-fb50-4ebc-b64b-074044d6cf8f")
+	)
+	(fp_line
+		(start 1.27 -5.588)
+		(end 1.27 5.588)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3ec7004a-e81c-41fc-9fa3-9d651484bfcd")
+	)
+	(fp_line
+		(start 1.27 5.588)
+		(end -5.334 5.588)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "de846a9f-2af6-46b9-bcde-2df21ccdfb40")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -10.04 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "22a442d8-37f5-4caf-b42b-f61b74d9fee6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 3.5 3.5)
+		(drill 1.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ea25c698-0cd5-4b5e-ba89-1124ea556b8d")
+	)
+	(pad "2" thru_hole oval
+		(at -5.3 0 90)
+		(size 6 4.5)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b20912ee-7792-4f47-a807-5ea0ff432556")
+	)
+	(pad "2" thru_hole circle
+		(at 0 -5.5 270)
+		(size 5.5 5.5)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b7222235-cd96-408b-af9a-e156732190fb")
+	)
+	(pad "2" thru_hole circle
+		(at 0 5.5)
+		(size 5.5 5.5)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7707fc82-43cc-44cd-ac18-161ba348bc47")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_Audio.3dshapes/Jack_3.5mm_CUI_SJ1-3514N_Horizontal.step"
+		(offset
+			(xyz -15.24 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

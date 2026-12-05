@@ -1,0 +1,116 @@
+(footprint "PCB_Spade THT 200mil"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 1.524 -3.048 0)
+		(unlocked yes)
+		(layer "B.SilkS")
+		(uuid "c6d1536b-34f9-4cf7-816a-499758bbef0e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Value" "PCB_Spade THT 200mil"
+		(at 0 3.556 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "bcd13751-4290-4fd3-8eec-72d5ab0c3dac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "PCB_Spade THT 200mil"
+		(at 1.524 5.588 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9d74a819-0543-45e9-a8e0-0a670a4aad84")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3a90370b-fdcd-4a86-aca0-666103e97424")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "221c3084-18c9-4114-bae9-036282423474")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -2.032 -2.032)
+		(end 7.112 2.032)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "B.SilkS")
+		(uuid "af71f63f-85c4-46ea-afb0-b2e7260db9e5")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.032 -5.08 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "64ca812e-bd00-4555-a570-9111e93633e9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 3 3)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b7ea8426-2ae0-4fe0-824e-6318f1acc281")
+	)
+	(pad "1" smd rect
+		(at 2.54 0)
+		(size 3.5 2.5)
+		(layers "B.Cu" "B.Mask")
+		(uuid "d7dc69e8-d278-43a8-a24d-e70552c34aaa")
+	)
+	(pad "1" thru_hole circle
+		(at 5.08 0)
+		(size 3 3)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0115874f-3684-47af-a6e7-ce30c6665b52")
+	)
+)

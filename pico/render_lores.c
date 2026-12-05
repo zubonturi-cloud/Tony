@@ -1,0 +1,131 @@
+/*
+ * VGA display logic adapted from AppleII-VGA
+ * Copyright (c) 2021-2023 Mark Aikens, David Kuder (MIT License)
+ * Modified for this project.
+ */
+
+#include "render.h"
+
+#include <pico/stdlib.h>
+#include "buffers.h"
+#include "colors.h"
+#include "vga.h"
+
+
+static void render_lores_line(uint line);
+
+
+static inline uint lores_line_to_mem_offset(uint line) {
+    return ((line & 0x7) << 7) + (((line >> 3) & 0x3) * 40);
+}
+
+
+void render_lores() {
+    vga_prepare_frame();
+    // Skip 48 lines to center vertically
+    vga_skip_lines(48);
+    {
+        for(uint line = 0; line < 24; line++) {
+            render_lores_line(line);
+        }
+    }
+}
+
+
+void render_mixed_lores() {
+    vga_prepare_frame();
+    // Skip 48 lines to center vertically
+    vga_skip_lines(48);
+
+    {
+        for(uint line = 0; line < MIX_MODE_LINE; line++) {
+            render_lores_line(line);
+        }
+    }
+
+    for(uint line = MIX_MODE_LINE; line < 24; line++) {
+        render_text_line(line, false);
+    }
+}
+
+
+static void render_lores_line(uint line) {
+    // Construct two scanlines for the two different colored cells at the same time
+    struct vga_scanline *sl1 = vga_prepare_scanline();
+    struct vga_scanline *sl2 = vga_prepare_scanline();
+    uint sl_pos = 0;
+
+    const uint8_t *page = text_mainmem_page1;
+    const uint8_t *line_buf = page + lores_line_to_mem_offset(line);
+
+    // Pad 40 pixels on the left to center horizontally
+    sl1->data[sl_pos] = (0 | THEN_EXTEND_7) | ((0 | THEN_EXTEND_7) << 16);  // 16 pixels per word
+    sl2->data[sl_pos] = (0 | THEN_EXTEND_7) | ((0 | THEN_EXTEND_7) << 16);  // 16 pixels per word
+    sl_pos++;
+    sl1->data[sl_pos] = (0 | THEN_EXTEND_7) | ((0 | THEN_EXTEND_7) << 16);  // 16 pixels per word
+    sl2->data[sl_pos] = (0 | THEN_EXTEND_7) | ((0 | THEN_EXTEND_7) << 16);  // 16 pixels per word
+    sl_pos++;
+    sl1->data[sl_pos] = (0 | THEN_EXTEND_3) | ((0 | THEN_EXTEND_3) << 16);  // 8 pixels per word
+    sl2->data[sl_pos] = (0 | THEN_EXTEND_3) | ((0 | THEN_EXTEND_3) << 16);  // 8 pixels per word
+    sl_pos++;
+
+    if(soft_monochrom) {
+        const uint32_t bits_to_pixels[4] = {
+            ((uint32_t)mono_bg_color << 16) | mono_bg_color,
+            ((uint32_t)mono_bg_color << 16) | mono_fg_color,
+            ((uint32_t)mono_fg_color << 16) | mono_bg_color,
+            ((uint32_t)mono_fg_color << 16) | mono_fg_color,
+        };
+
+        for(int i = 0; i < 40; i += 2) {
+            // Construct the bit patterns for both lines of the next two lores columns by extending each
+            // pixel's 4-bit color pattern to 14 bits
+            uint32_t bitpattern1 = (uint32_t)(line_buf[i] & 0xf) | ((uint32_t)(line_buf[i + 1] & 0xf) << 14);
+            uint32_t bitpattern2 = (uint32_t)((line_buf[i] >> 4) & 0xf) | ((uint32_t)((line_buf[i + 1] >> 4) & 0xf) << 14);
+
+            bitpattern1 |= (bitpattern1 << 4);
+            bitpattern1 |= (bitpattern1 & ~(uint32_t)0xc0) << 8;
+            bitpattern2 |= (bitpattern2 << 4);
+            bitpattern2 |= (bitpattern2 & ~(uint32_t)0xc0) << 8;
+
+            // Render out the pixels, least significant bit first
+            for(int j = 0; j < 14; j++) {
+                sl1->data[sl_pos] = bits_to_pixels[bitpattern1 & 0x03];
+                sl2->data[sl_pos] = bits_to_pixels[bitpattern2 & 0x03];
+                sl_pos++;
+
+                bitpattern1 >>= 2;
+                bitpattern2 >>= 2;
+            }
+        }
+    } else {
+        const uint16_t* palette = soft_lores_dimmer[line] ? ntsc_dark_palette : ntsc_palette;
+        for(int i = 0; i < 40; i++) {
+            uint32_t color1 = palette[line_buf[i] & 0xf];
+            uint32_t color2 = palette[(line_buf[i] >> 4) & 0xf];            
+            // Each lores pixel is 7 hires pixels, or 14 VGA pixels wide
+            sl1->data[sl_pos] = (color1 | THEN_EXTEND_6) | ((color1 | THEN_EXTEND_6) << 16);
+            sl2->data[sl_pos] = (color2 | THEN_EXTEND_6) | ((color2 | THEN_EXTEND_6) << 16);
+            sl_pos++;
+        }
+    }
+
+    if(soft_scanline_emulation) {
+        // Just insert a blank scanline between each rendered scanline
+        sl1->data[sl_pos] = THEN_WAIT_HSYNC;
+        sl2->data[sl_pos] = THEN_WAIT_HSYNC;
+        sl_pos++;
+
+        sl1->repeat_count = 3;
+        sl2->repeat_count = 3;
+    } else {
+        sl1->repeat_count = 7;
+        sl2->repeat_count = 7;
+    }
+
+    sl1->length = sl_pos;
+    sl2->length = sl_pos;
+    vga_submit_scanline(sl1);
+    vga_submit_scanline(sl2);
+}
+

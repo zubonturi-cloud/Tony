@@ -1,0 +1,265 @@
+(footprint "L_Axial_L29.9mm_D14.0mm_P36.00mm_Horizontal"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "Inductor, Axial series, Axial, Horizontal, pin pitch=38mm, , length*diameter=29.85*13.97mm^2, Vishay, IHA-105, http://www.vishay.com/docs/34014/iha.pdf")
+	(tags "Inductor Axial series Axial Horizontal pin pitch 38mm  length 29.85mm diameter 13.97mm Vishay IHA-105")
+	(property "Reference" "L1"
+		(at 19 -8.105 0)
+		(layer "F.SilkS")
+		(uuid "9b29443c-ad4f-4dc9-9eb3-52f9ccc9bacc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_Ferrite"
+		(at 19 8.105 0)
+		(layer "F.Fab")
+		(uuid "49de1d36-f671-434a-8753-cfaee235c018")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "L_Axial_L29.9mm_D14.0mm_P36.00mm_Horizontal"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e6839cbd-00b3-4a9c-a5bd-751919970484")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "94863320-f428-498e-8f0a-19ccd850bdeb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Inductor with ferrite core"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1e803e48-79a0-4ea0-9dd7-5cf98c157d6c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 1.44 0)
+		(end 3.955 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8fe392a5-49b1-4fff-bd29-da1a6b698250")
+	)
+	(fp_line
+		(start 3.955 -7.105)
+		(end 3.955 7.105)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "956fa806-13a6-4007-a711-bf300b9a3329")
+	)
+	(fp_line
+		(start 3.955 7.105)
+		(end 34.045 7.105)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "416947d5-2cfd-45ce-954e-2baf7b90e5a8")
+	)
+	(fp_line
+		(start 34.045 -7.105)
+		(end 3.955 -7.105)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3ba5dd3b-4730-4182-9027-26ba929b4780")
+	)
+	(fp_line
+		(start 34.045 7.105)
+		(end 34.045 -7.105)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "86a74fb4-9349-44e6-9ca7-8b3174c0be2b")
+	)
+	(fp_line
+		(start 36.56 0)
+		(end 34.045 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5ba0aaff-9451-426f-9bdc-9fed2beaf907")
+	)
+	(fp_line
+		(start -1.45 -7.24)
+		(end -1.45 7.24)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6c70c884-e78d-40b8-88f4-9def9bac2be0")
+	)
+	(fp_line
+		(start -1.45 7.24)
+		(end 39.45 7.24)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a1ef8077-6aaa-4c29-bc5f-fa832e96a254")
+	)
+	(fp_line
+		(start 39.45 -7.24)
+		(end -1.45 -7.24)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d07d38b2-471e-4086-8c1e-985a262db8c4")
+	)
+	(fp_line
+		(start 39.45 7.24)
+		(end 39.45 -7.24)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5cb1ddc0-a06f-42b0-bb6d-f56c0fd16cee")
+	)
+	(fp_line
+		(start 0 0)
+		(end 4.075 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2673e2a8-1173-4c3d-b9b2-5908836fa1f5")
+	)
+	(fp_line
+		(start 4.075 -6.985)
+		(end 4.075 6.985)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a9232268-e266-4333-a000-d19391f145a5")
+	)
+	(fp_line
+		(start 4.075 6.985)
+		(end 33.925 6.985)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c87d4b65-4924-4cb8-af16-12a862aee441")
+	)
+	(fp_line
+		(start 33.925 -6.985)
+		(end 4.075 -6.985)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5f2d03bb-242c-48c0-9939-daa4e939870d")
+	)
+	(fp_line
+		(start 33.925 6.985)
+		(end 33.925 -6.985)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1a12722a-6b1a-4a75-a543-7662c9bb280a")
+	)
+	(fp_line
+		(start 38 0)
+		(end 33.925 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "00168956-5149-417f-8e94-60ab83f881a3")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 19 0 0)
+		(layer "F.Fab")
+		(uuid "29a634f6-6c20-4ae0-8780-5bd812855bdf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 1 0)
+		(size 2.4 2.4)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "73a59b48-adfe-4e74-ab67-f8f3cafd1d2d")
+	)
+	(pad "2" thru_hole oval
+		(at 37 0)
+		(size 2.4 2.4)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "601443c5-1b9f-4c49-8bdb-fe24dcd4c825")
+	)
+	(model "${KICAD8_3DMODEL_DIR}/Inductor_THT.3dshapes/L_Axial_L29.9mm_D14.0mm_P38.00mm_Horizontal_Vishay_IHA-105.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

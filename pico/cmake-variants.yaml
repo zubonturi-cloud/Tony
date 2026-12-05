@@ -1,0 +1,27 @@
+buildType:
+  description: The build type
+  default: release
+  choices:
+    release:
+      short: Release
+      long: Optimize for speed
+      buildType: Release
+    debug:
+      short: Debug
+      long: Disable optimizations for debugging
+      buildType: Debug
+
+tonyModel:
+  description: The Tony model to support
+  default: SANTA_ANA
+  choices:
+    SANTA_ANA:
+      short: Santa Ana
+      long: Use the Santa Ana model PCB
+      settings:
+        TONY_MODEL: "SANTA_ANA"
+    DENVER:
+      short: Denver
+      long: Use the Denver model PCB
+      settings:
+        TONY_MODEL: "DENVER"

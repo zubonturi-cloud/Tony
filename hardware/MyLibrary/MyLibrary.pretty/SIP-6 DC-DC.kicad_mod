@@ -1,0 +1,261 @@
+(footprint "!SIP-6 DC-DC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SIP 8-pin (http://www.njr.com/semicon/PDF/package/SIP8_E.pdf)")
+	(tags "SIP8")
+	(property "Reference" "REF**"
+		(at 9.906 -6.477 0)
+		(layer "F.SilkS")
+		(uuid "09ef201f-0a12-40b6-ae93-179ae3f7acc9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "!SIP-6 DC-DC"
+		(at 8.89 2.4 0)
+		(layer "F.Fab")
+		(uuid "9c8ea4e8-c73d-42fd-bf78-09aa4da1d2ea")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c5635200-9eab-4d9c-8ebe-8e1ccd2f21aa")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1b7907e4-6b2a-44ab-aae7-9af9a99250d8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0.254 -5.334)
+		(end 19.685 -5.334)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "46ba2336-a76a-4312-a021-e33e3271501a")
+	)
+	(fp_line
+		(start 0.254 1.27)
+		(end 0.254 -5.334)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5a05af5d-ccf8-414b-ae87-3be89a019dca")
+	)
+	(fp_line
+		(start 0.254 1.27)
+		(end 19.685 1.27)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "27003be0-c21f-4fe8-a774-25e278f69c6a")
+	)
+	(fp_line
+		(start 19.685 -5.334)
+		(end 19.685 1.27)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "72aca0a0-03c5-44fa-b02b-4b14433b906a")
+	)
+	(fp_line
+		(start -2.413 -6.985)
+		(end 20.193 -6.985)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7cf76a71-f715-4895-a806-3bd714a0fa2c")
+	)
+	(fp_line
+		(start -2.413 3.302)
+		(end -2.413 -6.985)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "aac8376f-b987-4108-831c-e973e14514b1")
+	)
+	(fp_line
+		(start 20.193 -6.985)
+		(end 20.193 3.302)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4d395f63-9db6-4f78-b3fc-7948c9c7ecd3")
+	)
+	(fp_line
+		(start 20.193 3.302)
+		(end -2.413 3.302)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d0ca14b7-6e51-4091-a514-c48cda0befb5")
+	)
+	(fp_line
+		(start 0 -5.588)
+		(end 0 1.524)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7e860945-e776-4174-bda2-a404ce2e6c3a")
+	)
+	(fp_line
+		(start 1.93 -4.31)
+		(end 2.43 -3.81)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cb326d82-f9cf-40f1-881c-4cfec78e6e2e")
+	)
+	(fp_line
+		(start 2.43 -3.81)
+		(end 1.93 -3.31)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "14fdd3ec-3499-4262-9e08-df71fa2e3c9f")
+	)
+	(fp_line
+		(start 19.939 -5.588)
+		(end 0 -5.588)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "643bb4cd-a2a7-48aa-bd5e-32d58ab7ebb1")
+	)
+	(fp_line
+		(start 19.939 -5.588)
+		(end 19.939 1.524)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d2459a98-5446-4788-838c-d37b1896bf65")
+	)
+	(fp_line
+		(start 19.939 1.524)
+		(end 0 1.524)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4ab1064c-c7c8-4c50-bd69-946a15e4cf3d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 11.43 -3.81 0)
+		(layer "F.Fab")
+		(uuid "46380ec2-58dd-4e61-85e3-c0031d1f0fa8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 2.54 -3.81 90)
+		(size 1.45 1.45)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e58824c1-aec8-4753-aa40-c79a4eb5059e")
+	)
+	(pad "2" thru_hole circle
+		(at 5.08 -3.81 90)
+		(size 1.45 1.45)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "64b707f5-21c8-4dec-8849-6394c8bea21a")
+	)
+	(pad "4" thru_hole circle
+		(at 10.16 -3.81 90)
+		(size 1.45 1.45)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fadfcadf-88f6-4b8c-b2fe-88cd4f0eb91d")
+	)
+	(pad "5" thru_hole circle
+		(at 12.7 -3.81 90)
+		(size 1.45 1.45)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0859e47c-898d-4e03-b0d8-2ac7af8e9048")
+	)
+	(pad "6" thru_hole circle
+		(at 15.24 -3.81 90)
+		(size 1.45 1.45)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6a314646-164d-4d6c-901b-fb2853b13ac5")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_SIP.3dshapes/SIP-8_19x3mm_P2.54mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

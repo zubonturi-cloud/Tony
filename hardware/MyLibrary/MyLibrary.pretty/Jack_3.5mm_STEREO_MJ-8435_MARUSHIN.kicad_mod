@@ -1,0 +1,268 @@
+(footprint "Jack_3.5mm_STEREO_MJ-8435_MARUSHIN"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "TRS 3.5mm, horizontal, through-hole, with tip switch, https://www.cuidevices.com/product/resource/sj1-351xn.pdf")
+	(tags "TRS audio jack stereo horizontal")
+	(property "Reference" "J1"
+		(at 6.75 -5.5 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "9d896628-6be0-4eb4-82a9-d0c44e83c85d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "3.5mm STEREO"
+		(at 5.45 7.1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "0f26b3a4-8517-4bd5-aa4a-85aa6009f929")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1cfb8633-c840-4e06-9aa7-98089de5bbbb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Audio Jack, 3 Poles (Stereo / TRS)"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "37fb36bc-068d-400e-a14f-2061853d2fa3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "Jack*")
+	(sheetname "/")
+	(sheetfile "Tony_Freeman.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 2 -3.25)
+		(end -0.508 -3.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7f3616eb-33aa-466d-8ed8-ed2ef998001b")
+	)
+	(fp_line
+		(start 2 3.25)
+		(end -0.508 3.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c0fa820f-d19d-4deb-ac88-0741b8054c70")
+	)
+	(fp_line
+		(start 7.755 -3.25)
+		(end 5.5 -3.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "09c78c52-a0a6-46ce-9298-5927c6011428")
+	)
+	(fp_line
+		(start 7.755 3.25)
+		(end 5.5 3.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c78cd1fc-8fab-4c55-8c1f-7cbc93b966ad")
+	)
+	(fp_line
+		(start 12.25 -3.25)
+		(end 10.668 -3.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2233f917-f011-4c0a-8c6d-f4be5b935005")
+	)
+	(fp_line
+		(start 12.25 3.25)
+		(end 10.668 3.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ca746daa-4323-4486-b35a-16c05045487b")
+	)
+	(fp_line
+		(start 12.31 -3.25)
+		(end 12.31 3.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f5788f5f-8759-43be-9c62-7b402e56f9c1")
+	)
+	(fp_line
+		(start -1.8 -6.25)
+		(end -1.8 6.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "5de95d72-ba9c-475f-9c91-8a1a93fdb730")
+	)
+	(fp_rect
+		(start -5.8 -6.25)
+		(end 12.7 6.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "8cff6d34-83ee-49d5-a91f-2f47aa7ba690")
+	)
+	(fp_line
+		(start -4.25 -3)
+		(end -4.25 3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e43a6498-ca15-4b7c-91fa-c470ea7209c2")
+	)
+	(fp_line
+		(start -1.8 -5.75)
+		(end -1.8 -3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b5dc8d5a-30fb-468e-afbb-12cacccb8b70")
+	)
+	(fp_line
+		(start -1.8 5.75)
+		(end -1.8 3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6e83d30b-1772-483a-9554-d28721ef12f1")
+	)
+	(fp_line
+		(start 12.2 -3)
+		(end 12.2 3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1f205789-657f-42bd-8a90-befebf1b81a6")
+	)
+	(fp_line
+		(start 12.25 -3)
+		(end -4.25 -3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7d69c5c8-5f65-4ece-a000-c980cbbf6355")
+	)
+	(fp_line
+		(start 12.25 3)
+		(end -4.25 3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7111f0c8-41cf-4965-82e7-c5078fb0f199")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 5.2 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6df154da-cc5d-499b-ab7c-4cf1b567f2cf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 9.25 2.25 90)
+		(size 3 3)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5ba0234c-f92d-4cad-87d2-c50ccae9cfb0")
+	)
+	(pad "2" thru_hole circle
+		(at 3.75 -2.75 270)
+		(size 3 3)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2703a770-5faa-430f-ac85-8c0d822241ef")
+	)
+	(pad "2" thru_hole circle
+		(at 3.75 2.75)
+		(size 3 3)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8992f766-3c41-4d4d-bfd5-ed615124c25f")
+	)
+	(pad "3" thru_hole circle
+		(at 9.25 -2.25)
+		(size 3 3)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a0893edc-7d6a-4f5d-bc5b-c095658d0ac3")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_Audio.3dshapes/Jack_3.5mm_CUI_SJ1-3514N_Horizontal.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
